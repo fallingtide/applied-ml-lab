@@ -1,0 +1,28 @@
+{
+  "L": 3,
+  "filters": 8,
+  "k": 3,
+  "num_params": 2193,
+  "selection_val_acc": 0.9925,
+  "refit_val_acc": 0.9925,
+  "test_acc": 0.9875,
+  "test_confusion_matrix": [
+    [
+      309,
+      4
+    ],
+    [
+      1,
+      86
+    ]
+  ],
+  "wilson95": [
+    0.9710762638040326,
+    0.9946492492200284
+  ],
+  "test_evaluation_blocks": 1,
+  "selection_seed": 0,
+  "threshold": 0.5,
+  "original_grid_max_correct": 399,
+  "selection_cutoff_correct": 393
+}

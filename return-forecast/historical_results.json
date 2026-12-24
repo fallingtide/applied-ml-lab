@@ -1,0 +1,68 @@
+{
+  "year": 2024,
+  "architecture": "gru16",
+  "shrink": 0.75,
+  "policy": "tilt_3bp",
+  "scenarios": [
+    {
+      "rule": "Locked policy at next open",
+      "cumulative_return": -0.03415912874857252,
+      "mean_daily": -7.487436343885608e-05,
+      "diff_vs_hold": -0.001347194173702981,
+      "diff_low": -0.0024166486235335416,
+      "diff_high": -0.0003601067394040961,
+      "mean_exposure": 0.618900077550539,
+      "turnover": 66.92923400370853,
+      "rebalance_days": 152,
+      "drawdown": -0.19018850414326616
+    },
+    {
+      "rule": "Buy and hold from first open",
+      "cumulative_return": 0.3439400415912335,
+      "mean_daily": 0.001272319810264125,
+      "diff_vs_hold": 0.0,
+      "diff_low": 0.0,
+      "diff_high": 0.0,
+      "mean_exposure": 1.0,
+      "turnover": 1.004381855574163,
+      "rebalance_days": 5,
+      "drawdown": -0.1535515108708213
+    },
+    {
+      "rule": "Additional one-day delay",
+      "cumulative_return": 0.15730200424681207,
+      "mean_daily": 0.0006348748559182291,
+      "diff_vs_hold": -0.0006374449543458957,
+      "diff_low": -0.0015869707911149325,
+      "diff_high": 0.00017728654856828059,
+      "mean_exposure": 0.6152341273864583,
+      "turnover": 66.87879474188082,
+      "rebalance_days": 151,
+      "drawdown": -0.12599193294644695
+    },
+    {
+      "rule": "Constant exposure diagnostic",
+      "cumulative_return": 0.20918143655914467,
+      "mean_daily": 0.0007917818917609435,
+      "diff_vs_hold": -0.0004805379185031814,
+      "diff_low": -0.0011765408959931339,
+      "diff_high": 0.00017417444881744025,
+      "mean_exposure": 0.6189000775505391,
+      "turnover": 1.2550776306328983,
+      "rebalance_days": 252,
+      "drawdown": -0.09689688991604761
+    },
+    {
+      "rule": "Locked policy at ten basis points",
+      "cumulative_return": -0.0659936492475699,
+      "mean_daily": -0.00020765704872357938,
+      "diff_vs_hold": -0.0014799768589877044,
+      "diff_low": -0.0025480018784932025,
+      "diff_high": -0.0005120828267761719,
+      "mean_exposure": 0.618900077550539,
+      "turnover": 66.9181504445354,
+      "rebalance_days": 152,
+      "drawdown": -0.19999477152870582
+    }
+  ]
+}
